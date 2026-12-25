@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1760" height="900" viewBox="0 0 1760 900">
+<defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L9,3 L0,6 Z" fill="#111111"/></marker></defs>
+<rect width="1760" height="900" fill="#F4EEE1"/>
+<text x="70" y="89" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="54" font-weight="900" fill="#111111" text-anchor="start">XFO-AI</text>
+<text x="330" y="85" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="27" font-weight="600" fill="#45413A" text-anchor="start">real CLI output — xfo-ai and the legacy unimem alias</text>
+<rect x="70" y="140" width="1620" height="690" rx="28" fill="#141310" stroke="#111111" stroke-width="4"/>
+<circle cx="122" cy="186" r="13" fill="#F4EEE1"/>
+<circle cx="166" cy="186" r="13" fill="#B8AF9C"/>
+<circle cx="210" cy="186" r="13" fill="#6E6759"/>
+<text x="880" y="188" font-family="DejaVu Sans Mono, monospace" font-size="24" font-weight="600" fill="#F4EEE1" text-anchor="middle">xfo-ai — terminal</text>
+<text x="116" y="254" font-family="DejaVu Sans Mono, monospace" font-size="26" font-weight="700" fill="#F4EEE1" text-anchor="start">$ xfo-ai add &quot;TypeScript strict + Tailwind&quot; --category preference</text>
+<text x="116" y="300" font-family="DejaVu Sans Mono, monospace" font-size="26" font-weight="400" fill="#CFC6B2" text-anchor="start">Saved memory 4a17d5df-…  category: preference  source: claude</text>
+<text x="116" y="346" font-family="DejaVu Sans Mono, monospace" font-size="26" font-weight="700" fill="#F4EEE1" text-anchor="start">$ xfo-ai add &quot;Never use purple gradients&quot; --priority hard --project qamarpay</text>
+<text x="116" y="392" font-family="DejaVu Sans Mono, monospace" font-size="26" font-weight="400" fill="#CFC6B2" text-anchor="start">Saved memory 00d14ce3-…  priority: hard  project: qamarpay  trust: user-confirmed</text>
+<text x="116" y="438" font-family="DejaVu Sans Mono, monospace" font-size="26" font-weight="700" fill="#F4EEE1" text-anchor="start">$ unimem add &quot;Tests before every commit&quot; --category workflow   # legacy alias</text>
+<text x="116" y="484" font-family="DejaVu Sans Mono, monospace" font-size="26" font-weight="400" fill="#CFC6B2" text-anchor="start">Saved memory 13428b92-…  category: workflow  source: windsurf</text>
+<text x="116" y="530" font-family="DejaVu Sans Mono, monospace" font-size="26" font-weight="700" fill="#F4EEE1" text-anchor="start">$ xfo-ai search &quot;which database and cache do we use?&quot;</text>
+<text x="116" y="576" font-family="DejaVu Sans Mono, monospace" font-size="26" font-weight="400" fill="#CFC6B2" text-anchor="start">1. [0.989] (general HARD RULE) Never use purple gradients [forbidden, design]</text>
+<text x="116" y="622" font-family="DejaVu Sans Mono, monospace" font-size="26" font-weight="400" fill="#CFC6B2" text-anchor="start">2. [0.654] (project) PostgreSQL + Redis cache [postgres, redis]</text>
+<text x="116" y="668" font-family="DejaVu Sans Mono, monospace" font-size="26" font-weight="700" fill="#F4EEE1" text-anchor="start">$ xfo-ai context --project qamarpay &quot;design colors&quot;</text>
+<text x="116" y="714" font-family="DejaVu Sans Mono, monospace" font-size="26" font-weight="400" fill="#CFC6B2" text-anchor="start">## XFO-AI context for project &quot;qamarpay&quot; — hard rules first, always</text>
+<text x="116" y="760" font-family="DejaVu Sans Mono, monospace" font-size="26" font-weight="400" fill="#CFC6B2" text-anchor="start">- Never use purple gradients (source: cli, trust: user-confirmed)</text>
+</svg>

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="640" viewBox="0 0 1280 640">
+<defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L9,3 L0,6 Z" fill="#111111"/></marker></defs>
+<rect width="1280" height="640" fill="#F4EEE1"/>
+<text x="64" y="160" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="128" font-weight="900" fill="#111111" text-anchor="start">XFO-AI</text>
+<text x="68" y="254" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="50" font-weight="700" fill="#111111" text-anchor="start">One local brain for</text>
+<text x="68" y="316" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="50" font-weight="700" fill="#111111" text-anchor="start">every AI tool.</text>
+<text x="68" y="378" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="26" font-weight="400" fill="#45413A" text-anchor="start">Private, local-first MCP memory —</text>
+<text x="68" y="414" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="26" font-weight="400" fill="#45413A" text-anchor="start">SQLite + semantic search, so your AI tools</text>
+<text x="68" y="450" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="26" font-weight="400" fill="#45413A" text-anchor="start">finally share the same context.</text>
+<rect x="68" y="516" width="140" height="58" rx="29" fill="#F4EEE1" stroke="#111111" stroke-width="3"/>
+<text x="138.0" y="550" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="24" font-weight="600" fill="#111111" text-anchor="middle">Claude</text>
+<rect x="226" y="516" width="140" height="58" rx="29" fill="#F4EEE1" stroke="#111111" stroke-width="3"/>
+<text x="296.0" y="550" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="24" font-weight="600" fill="#111111" text-anchor="middle">Cursor</text>
+<rect x="384" y="516" width="176" height="58" rx="29" fill="#F4EEE1" stroke="#111111" stroke-width="3"/>
+<text x="472.0" y="550" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="24" font-weight="600" fill="#111111" text-anchor="middle">Windsurf</text>
+<rect x="842" y="72" width="374" height="118" rx="22" fill="#F9F3E6" stroke="#111111" stroke-width="3"/>
+<circle cx="884" cy="131" r="13" fill="#111111"/>
+<text x="920" y="119" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="28" font-weight="700" fill="#111111" text-anchor="start">preference</text>
+<text x="920" y="159" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="21" font-weight="400" fill="#45413A" text-anchor="start">TypeScript strict + Tailwind</text>
+<rect x="842" y="214" width="374" height="118" rx="22" fill="#F9F3E6" stroke="#111111" stroke-width="3"/>
+<circle cx="884" cy="273" r="13" fill="#111111"/>
+<text x="920" y="261" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="28" font-weight="700" fill="#111111" text-anchor="start">project</text>
+<text x="920" y="301" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="21" font-weight="400" fill="#45413A" text-anchor="start">PostgreSQL + Redis cache</text>
+<rect x="842" y="356" width="374" height="118" rx="22" fill="#F9F3E6" stroke="#111111" stroke-width="3"/>
+<circle cx="884" cy="415" r="13" fill="#111111"/>
+<text x="920" y="403" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="28" font-weight="700" fill="#111111" text-anchor="start">workflow</text>
+<text x="920" y="443" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="21" font-weight="400" fill="#45413A" text-anchor="start">Tests before every commit</text>
+<rect x="842" y="516" width="374" height="58" rx="29" fill="#F4EEE1" stroke="#111111" stroke-width="3"/>
+<text x="1029.0" y="550" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="24" font-weight="600" fill="#111111" text-anchor="middle">Local LLMs</text>
+</svg>

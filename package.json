@@ -1,0 +1,70 @@
+{
+  "name": "@o7sa/xfo-ai",
+  "version": "0.5.2",
+  "description": "XFO-AI \u2014 One local brain for every AI tool. Private, local-first MCP memory \u2014 SQLite + semantic search, so your AI tools finally share the same context.",
+  "type": "module",
+  "license": "SEE LICENSE IN LICENSE",
+  "bin": {
+    "xfo-ai": "./dist/index.js",
+    "unimem": "./dist/index.js"
+  },
+  "main": "./dist/index.js",
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json && node -e \"require('node:fs').chmodSync('dist/index.js', 0o755)\"",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "npm run build && tsc -p tsconfig.test.json && node --test dist-test/test/*.test.js",
+    "start": "node dist/index.js serve",
+    "prepublishOnly": "npm run typecheck && npm test"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "ai-memory",
+    "local-first",
+    "sqlite",
+    "semantic-search",
+    "vector-search",
+    "embeddings",
+    "claude",
+    "cursor",
+    "windsurf",
+    "llm",
+    "typescript",
+    "privacy",
+    "developer-tools"
+  ],
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.3",
+    "better-sqlite3": "^13.2.0",
+    "commander": "^15.1.0",
+    "sqlite-vec": "^0.1.9",
+    "zod": "^4.6.7"
+  },
+  "optionalDependencies": {
+    "@huggingface/transformers": "^4.3.2"
+  },
+  "devDependencies": {
+    "@types/better-sqlite3": "^9.6.0",
+    "@types/node": "^22.0.0",
+    "typescript": "^5.9.0"
+  },
+  "homepage": "https://github.com/o7sa/xfoai#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/o7sa/xfoai.git"
+  },
+  "bugs": {
+    "url": "https://github.com/o7sa/xfoai/issues"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}

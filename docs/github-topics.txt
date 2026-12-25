@@ -1,0 +1,26 @@
+Suggested GitHub repository topics for https://github.com/o7sa/xfoai
+(one per line; paste into Settings -> General -> Topics, or the gear icon
+next to "About" on the repository home page)
+
+mcp
+model-context-protocol
+ai-memory
+local-first
+sqlite
+semantic-search
+vector-search
+embeddings
+claude
+cursor
+windsurf
+llm
+typescript
+privacy
+developer-tools
+
+Suggested "About" description:
+XFO-AI — One local brain for every AI tool. Private, local-first MCP memory — SQLite + semantic search, so your AI tools finally share the same context.
+
+Suggested social preview image:
+assets/social-preview.png (1280x640) — upload under
+Settings -> General -> Social preview.

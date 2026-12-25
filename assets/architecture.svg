@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+<defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L9,3 L0,6 Z" fill="#111111"/></marker></defs>
+<rect width="1600" height="900" fill="#F4EEE1"/>
+<text x="70" y="116" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="76" font-weight="900" fill="#111111" text-anchor="start">XFO-AI</text>
+<text x="72" y="175" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="30" font-weight="600" fill="#45413A" text-anchor="start">How it works — every tool, one shared local memory.</text>
+<rect x="70" y="240" width="290" height="62" rx="31" fill="#F9F3E6" stroke="#111111" stroke-width="3"/>
+<text x="215.0" y="277" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="27" font-weight="600" fill="#111111" text-anchor="middle">Claude</text>
+<rect x="70" y="324" width="290" height="62" rx="31" fill="#F9F3E6" stroke="#111111" stroke-width="3"/>
+<text x="215.0" y="361" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="27" font-weight="600" fill="#111111" text-anchor="middle">Cursor</text>
+<rect x="70" y="408" width="290" height="62" rx="31" fill="#F9F3E6" stroke="#111111" stroke-width="3"/>
+<text x="215.0" y="445" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="27" font-weight="600" fill="#111111" text-anchor="middle">Windsurf</text>
+<rect x="70" y="492" width="290" height="62" rx="31" fill="#F9F3E6" stroke="#111111" stroke-width="3"/>
+<text x="215.0" y="529" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="27" font-weight="600" fill="#111111" text-anchor="middle">Gemini CLI</text>
+<rect x="70" y="576" width="290" height="62" rx="31" fill="#F9F3E6" stroke="#111111" stroke-width="3"/>
+<text x="215.0" y="613" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="27" font-weight="600" fill="#111111" text-anchor="middle">Codex</text>
+<rect x="70" y="660" width="290" height="62" rx="31" fill="#F9F3E6" stroke="#111111" stroke-width="3"/>
+<text x="215.0" y="697" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="27" font-weight="600" fill="#111111" text-anchor="middle">Local LLMs</text>
+<rect x="470" y="240" width="560" height="504" rx="28" fill="#F9F3E6" stroke="#111111" stroke-width="4"/>
+<text x="750" y="336" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="64" font-weight="900" fill="#111111" text-anchor="middle">XFO-AI</text>
+<text x="750" y="384" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="26" font-weight="600" fill="#45413A" text-anchor="middle">MCP server · stdio · no open ports</text>
+<rect x="498" y="430" width="242" height="58" rx="29" fill="#F4EEE1" stroke="#111111" stroke-width="3"/>
+<text x="619.0" y="463" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="21" font-weight="600" fill="#111111" text-anchor="middle">save_memory</text>
+<rect x="760" y="430" width="242" height="58" rx="29" fill="#F4EEE1" stroke="#111111" stroke-width="3"/>
+<text x="881.0" y="463" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="21" font-weight="600" fill="#111111" text-anchor="middle">search_memory</text>
+<rect x="498" y="512" width="242" height="58" rx="29" fill="#F4EEE1" stroke="#111111" stroke-width="3"/>
+<text x="619.0" y="545" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="21" font-weight="600" fill="#111111" text-anchor="middle">list_memories</text>
+<rect x="760" y="512" width="242" height="58" rx="29" fill="#F4EEE1" stroke="#111111" stroke-width="3"/>
+<text x="881.0" y="545" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="21" font-weight="600" fill="#111111" text-anchor="middle">update_memory</text>
+<rect x="498" y="594" width="242" height="58" rx="29" fill="#F4EEE1" stroke="#111111" stroke-width="3"/>
+<text x="619.0" y="627" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="21" font-weight="600" fill="#111111" text-anchor="middle">delete_memory</text>
+<rect x="760" y="594" width="242" height="58" rx="29" fill="#F4EEE1" stroke="#111111" stroke-width="3"/>
+<text x="881.0" y="627" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="21" font-weight="600" fill="#111111" text-anchor="middle">get_project_context</text>
+<text x="750" y="712" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="24" font-weight="600" fill="#45413A" text-anchor="middle">hard rules first · dedupe · history</text>
+<rect x="1140" y="240" width="390" height="330" rx="28" fill="#F9F3E6" stroke="#111111" stroke-width="4"/>
+<text x="1335" y="326" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="52" font-weight="900" fill="#111111" text-anchor="middle">SQLite</text>
+<circle cx="1196" cy="372" r="7" fill="#111111"/>
+<text x="1222" y="377" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="25" font-weight="500" fill="#111111" text-anchor="start">~/.xfo-ai/memory.db</text>
+<circle cx="1196" cy="414" r="7" fill="#111111"/>
+<text x="1222" y="419" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="25" font-weight="500" fill="#111111" text-anchor="start">memories + provenance</text>
+<circle cx="1196" cy="456" r="7" fill="#111111"/>
+<text x="1222" y="461" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="25" font-weight="500" fill="#111111" text-anchor="start">sqlite-vec vectors</text>
+<circle cx="1196" cy="498" r="7" fill="#111111"/>
+<text x="1222" y="503" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="25" font-weight="500" fill="#111111" text-anchor="start">FTS5 keyword index</text>
+<circle cx="1196" cy="540" r="7" fill="#111111"/>
+<text x="1222" y="545" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="25" font-weight="500" fill="#111111" text-anchor="start">version history</text>
+<rect x="1140" y="604" width="390" height="140" rx="28" fill="#F4EEE1" stroke="#111111" stroke-width="3"/>
+<text x="1335" y="657" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="30" font-weight="700" fill="#111111" text-anchor="middle">AGENTS.md export</text>
+<text x="1335" y="698" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="21" font-weight="400" fill="#45413A" text-anchor="middle">hard rules, committed to your repo</text>
+<line x1="368" y1="271" x2="458" y2="271" stroke="#111111" stroke-width="4" marker-end="url(#arrow)"/>
+<line x1="368" y1="439" x2="458" y2="439" stroke="#111111" stroke-width="4" marker-end="url(#arrow)"/>
+<line x1="368" y1="607" x2="458" y2="607" stroke="#111111" stroke-width="4" marker-end="url(#arrow)"/>
+<line x1="1038" y1="405" x2="1128" y2="405" stroke="#111111" stroke-width="4" marker-end="url(#arrow)"/>
+<line x1="1128" y1="455" x2="1038" y2="455" stroke="#111111" stroke-width="4" marker-end="url(#arrow)"/>
+<line x1="1335" y1="578" x2="1335" y2="596" stroke="#111111" stroke-width="4" marker-end="url(#arrow)"/>
+<text x="70" y="834" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="26" font-weight="500" fill="#45413A" text-anchor="start">Local-first and private: nothing leaves your machine. Legacy unimem command and ~/.unimem data keep working.</text>
+</svg>
