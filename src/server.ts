@@ -20,7 +20,7 @@ import {
 } from "./types.js";
 import { log } from "./utils.js";
 
-export const XFO_AI_VERSION = "0.5.2";
+export const XFO_AI_VERSION = "0.5.3";
 /** @deprecated Legacy alias from before the XFO-AI rebrand. */
 export const UNIMEM_VERSION = XFO_AI_VERSION;
 

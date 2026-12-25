@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.5.3 — 2026-12-26
+
+- **README images**: banner, architecture, and terminal images now use
+  absolute PNG URLs from
+  [github.com/o7sa/xfoai](https://github.com/o7sa/xfoai) so they render
+  on npm. No code or behavior changes.
+
 ## 0.5.2 — 2026-12-26
 
 - **New repository**: XFO-AI now lives at

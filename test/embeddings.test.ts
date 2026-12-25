@@ -144,7 +144,7 @@ describe("XFO-AI rebrand compatibility", () => {
       readFileSync(new URL("../../package.json", import.meta.url), "utf8"),
     ) as { name: string; version: string; bin: Record<string, string> };
     assert.equal(pkg.name, "@o7sa/xfo-ai");
-    assert.equal(pkg.version, "0.5.2");
+    assert.equal(pkg.version, "0.5.3");
     assert.equal(pkg.bin["xfo-ai"], "./dist/index.js");
     assert.equal(pkg.bin["unimem"], "./dist/index.js");
   });

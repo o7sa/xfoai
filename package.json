@@ -1,6 +1,6 @@
 {
   "name": "@o7sa/xfo-ai",
-  "version": "0.5.2",
+  "version": "0.5.3",
   "description": "XFO-AI \u2014 One local brain for every AI tool. Private, local-first MCP memory \u2014 SQLite + semantic search, so your AI tools finally share the same context.",
   "type": "module",
   "license": "SEE LICENSE IN LICENSE",

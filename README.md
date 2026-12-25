@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.svg" alt="XFO-AI — One local brain for every AI tool" width="100%">
+  <img src="https://raw.githubusercontent.com/o7sa/xfoai/main/assets/banner.png" alt="XFO-AI — One local brain for every AI tool" width="100%">
 </p>
 
 <p align="center">
@@ -38,7 +38,7 @@ No cloud. No account. No API key. No open ports. Just a local brain your tools c
 - 🌐 **Arabic ↔ English search** — Arabic queries expand with English synonyms (آيبان/IBAN, تدرجات بنفسجية/purple gradients, هللات/halalas…) with Arabic normalization, and vice versa.
 
 <p align="center">
-  <img src="assets/architecture.svg" alt="How XFO-AI works: AI tools connect over MCP (stdio) to XFO-AI, which stores memories, vectors, and an FTS5 index in a local SQLite database" width="100%">
+  <img src="https://raw.githubusercontent.com/o7sa/xfoai/main/assets/architecture.png" alt="How XFO-AI works: AI tools connect over MCP (stdio) to XFO-AI, which stores memories, vectors, and an FTS5 index in a local SQLite database" width="100%">
 </p>
 
 ## Quickstart
@@ -54,7 +54,7 @@ From source instead:
 
 ```bash
 git clone https://github.com/o7sa/xfoai.git
-cd xfo-ai
+cd xfoai
 npm install
 npm run build
 npm link        # puts the `xfo-ai` command on your PATH (plus the legacy `unimem` alias)
@@ -81,7 +81,7 @@ xfo-ai export --project qamarpay --out AGENTS.md    # commit rules to the repo
 ```
 
 <p align="center">
-  <img src="assets/terminal.svg" alt="Real XFO-AI CLI output: adding two memories, searching, and listing them" width="100%">
+  <img src="https://raw.githubusercontent.com/o7sa/xfoai/main/assets/terminal.png" alt="Real XFO-AI CLI output: adding two memories, searching, and listing them" width="100%">
 </p>
 
 > The first save/search downloads the embedding model once (cached in `~/.xfo-ai/models`); after that everything runs fully offline. Prefer zero downloads? Set `XFO_AI_EMBEDDINGS=hash` to use the built-in offline embedder.
